@@ -11,9 +11,9 @@
 ### High school developer learning Full-Stack Web Development
 
 - ⚙️ I'm currently working on **a room-based chat web app**
-- 🌱 I'm currently learning **Python**
+- 📖 I'm currently learning **Python**
 - 🤝 I'm looking for help with **AI/ML and Game Development projects**
-- 😄 Fun fact: **I love jazz music**
+- 🎸 Fun fact: **I love jazz music!**
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
