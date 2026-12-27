@@ -10,7 +10,7 @@
 
 ### High school developer learning Software Engineering
 
-- ⚙️ I'm currently working on **a jazz guitar practice app**
+- ⚙️ I'm currently working on **a trading-style interface for Earth's stats**
 - 🤝 I'm looking for help with **AI/ML, Full-Stack, and Game Development projects**
 - 🎸 Fun fact: **I love jazz music!**
 
