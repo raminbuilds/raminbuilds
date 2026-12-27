@@ -10,7 +10,7 @@
 
 ### High school developer learning Full-Stack Web Development
 
-- ⚙️ I'm currently working on **a guitar practice app**
+- ⚙️ I'm currently working on **a macOS jazz guitar practice app**
 - 📖 I'm currently learning **Python**
 - 🤝 I'm looking for help with **AI/ML and Game Development projects**
 - 🎸 Fun fact: **I love jazz music!**
