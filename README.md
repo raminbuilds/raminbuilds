@@ -23,6 +23,8 @@
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vscode" alt="vscode" width="40" height="40"/></a>
   <a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=supabase" alt="supabase" width="40" height="40"/></a>
   <a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vercel" alt="vercel" width="40" height="40"/></a>
+  <a href="https://claude.com/" target="_blank" rel="noreferrer"><img src="https://skill.sen-ui.com/icons/claude-color.svg" alt="claude" width="40" height="40"/></a>
+  <a href="https://openai.com/codex/" target="_blank" rel="noreferrer"><img src="https://skill.sen-ui.com/icons/codex-color.svg" alt="codex" width="40" height="40"/></a>
 </p>
 
 <h3 align="left">📖 Currently Learning (Basics) or Will Learn:</h3>
